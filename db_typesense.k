@@ -1,7 +1,7 @@
 namespace db_typesense;
 
 import std;
-import .internal.core;
+import .internal.db_typesense_core;
 
 struct SuggestReply {
     ok:          bool = false,
@@ -26,7 +26,7 @@ fn suggest_text(dict: const u8[:], req_id: i64, query: const u8[:], max_dist: i6
     for i in 0..(dict.len + 1) {
         if i == dict.len || dict[i] == 124 {
             if i > start {
-                let dist = core::edit_distance(query, dict[start..i]);
+                let dist = db_typesense_core::edit_distance(query, dict[start..i]);
                 if dist <= max_dist {
                     cnt += 1;
                     if dist < best { best = dist; }

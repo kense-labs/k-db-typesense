@@ -1,4 +1,4 @@
-namespace core;
+namespace db_typesense_core;
 
 import std;
 
