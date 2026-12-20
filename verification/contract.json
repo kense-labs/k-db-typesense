@@ -1,0 +1,8 @@
+{
+  "scope": "Typesense 拼写建议与 Levenshtein 编辑距离排序器，计算精确编辑距离并按距离上限过滤推荐词。",
+  "domain": "最大编辑距离 0..3 与 6 组候选拼写查询共 24 组拼写建议。",
+  "mutant": [
+    "                if dist <= max_dist {",
+    "                if dist < max_dist {"
+  ]
+}
