@@ -1,6 +1,6 @@
 # k-db-typesense
 
-K0660 · 拼写搜索接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0660 · 拼写搜索接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Typesense 拼写建议与 Levenshtein 编辑距离排序器，计算精确编辑距离并按距离上限过滤推荐词。
 
@@ -11,7 +11,7 @@ Typesense 拼写建议与 Levenshtein 编辑距离排序器，计算精确编辑
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import db_typesense;`：
 
 ```sh
-k add kense-labs/k-db-typesense --version "^0.1.0"
+k add kense-labs/k-db-typesense --version "^0.1.1"
 k lock
 k audit
 ```
