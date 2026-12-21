@@ -2,7 +2,7 @@ namespace db_typesense_core;
 
 import std;
 
-fn edit_distance(a: const u8[:], b: const u8[:]) -> i64 {
+inline fn edit_distance(a: const u8[:], b: const u8[:]) -> i64 {
     let m = if a.len < 15 { a.len } else { 15 };
     let n = if b.len < 15 { b.len } else { 15 };
     var prev: i64[16] = [0; 16];

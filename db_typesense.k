@@ -11,12 +11,12 @@ struct SuggestReply {
     min_dist:    i64  = -1,
 }
 
-fn typesense_diagnostic(rc: i64) -> const u8[:] {
+inline fn typesense_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid query or edit distance threshold";
 }
 
-fn suggest_text(dict: const u8[:], req_id: i64, query: const u8[:], max_dist: i64) -> SuggestReply {
+inline fn suggest_text(dict: const u8[:], req_id: i64, query: const u8[:], max_dist: i64) -> SuggestReply {
     if req_id <= 0 || query.len == 0 || max_dist < 0 || max_dist > 3 {
         return SuggestReply { ok: false, rc: 1, req_id: req_id, suggestions: 0, min_dist: -1 };
     }
